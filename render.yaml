@@ -1,0 +1,20 @@
+# Dark Horizon: Guerra Eterna | Beta 24
+# Serviço pago. Confira o valor exibido pelo Render antes de implantar.
+services:
+  - type: web
+    name: dark-horizon-guerra-eterna
+    runtime: docker
+    plan: "0.5c-512mb"
+    region: virginia
+    numInstances: 1
+    autoDeployTrigger: "off"
+    healthCheckPath: /health
+    disk:
+      name: reino
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: OWNER_PASSWORD
+        sync: false
+      - key: BETA_CODE
+        sync: false

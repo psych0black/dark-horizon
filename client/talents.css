@@ -1,0 +1,45 @@
+#talents{position:absolute;inset:0;pointer-events:auto;display:flex;flex-direction:column;gap:1.2vh;padding:2.2vh 3vw 1.6vh;overflow-y:auto;touch-action:pan-y;scrollbar-width:thin;background:radial-gradient(ellipse at 27% 20%,#242f42ea,#0a1019f7 58%,#070b11 100%);color:#ece7d9;font:clamp(12px, .96vw,16px)/1.35 "Segoe UI",sans-serif;z-index:4;--edge:#d9c39440;--paper:#babfcb;--affinity:color-mix(in srgb,var(--class) 18%,#0a1422)}
+#talents *{box-sizing:border-box}#talents header,#talents .barInfo,#talents h2,.detailRow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#talents header{border-bottom:1px solid var(--edge);padding:0 0 .85em}#talents header>div:first-child{flex:1}
+#talents h1,#talents h2,#talents h3{font-family:Cinzel,Georgia,serif;line-height:1.16;letter-spacing:.045em;margin:0;color:#f8e7c5;text-transform:none}
+#talents h1{font-size:1.85em;margin-top:3px}#talents h2{font-size:1.24em}#talents h3{font-size:1.18em;color:var(--class);margin:.6em 0}
+#talents header small,.school{font-size:.81em;letter-spacing:.18em;color:var(--class);text-transform:uppercase}#talents small{display:block}
+#talents .btn,#talents .learn{border:1px solid var(--edge);padding:.7em 1em;font:inherit;letter-spacing:0;min-height:0;text-transform:none;background:#122132;color:#f2dfb6;cursor:pointer}
+#talentBudget{font-size:1.04em;margin-right:1em;text-align:right}#talentBudget strong{font-size:1.52em;color:var(--class)}#talentBudget small{font-size:.82em;letter-spacing:.02em;color:#a4a8b0}
+.skillBody{display:grid;flex:1 1 0;grid-template-columns:minmax(162px,21%) 1fr minmax(248px,25%);gap:1.5vw;min-height:405px}
+#talents aside{border:1px solid var(--edge);padding:1.05em 1.25em;background:#080f1aac;min-height:0;overflow:auto;scrollbar-width:thin}
+#talents .identity{display:flex;flex-direction:column;align-items:stretch;text-align:center;background:radial-gradient(ellipse at center 40%,var(--affinity),#09121c 70%)}
+#talents .rpgportraitText{font-size:1.22em;color:#ffebc9;line-height:1.4;padding:0;overflow-wrap:anywhere}#talents .rpgportraitText small{font-size:.8em;color:var(--paper)}
+#talents #gearPreview{min-height:150px;flex:1 1 250px;background:transparent!important;border:none!important;height:auto!important}
+#talents #gearPreview canvas{position:absolute;inset:0}#spiritCard{border-top:1px solid var(--edge);font-size:.94em}#spiritCard .btn{padding:.36em 1em;margin-top:.5em}
+#branches{display:grid;grid-template-rows:1fr 1fr;gap:1.25em;min-width:0}
+.branch{display:flex;flex-direction:column;gap:.75em;min-height:0}.branch h2::after{content:"";height:1px;background:linear-gradient(90deg,var(--edge),transparent);flex:1}.branch h2 small{order:2;font:600 .8em "Segoe UI";color:var(--class)}
+.constellation{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:.82em 1.35vw;flex:1}
+.constellation::before{content:"";position:absolute;left:11%;right:11%;top:23%;height:54%;border:1px solid var(--class);opacity:.5;border-left:none;filter:drop-shadow(0 0 3px var(--class));pointer-events:none}
+.constellation::after{content:"";height:55%;width:1px;background:var(--class);opacity:.42;position:absolute;left:88%;top:23%;pointer-events:none}
+#talents .skillNode,#talents .buildSlot{display:flex;position:relative;align-items:center;justify-content:center;z-index:1;flex-direction:column;min-width:0;min-height:0;line-height:1.15;background:linear-gradient(#182837,#0d1621);border:1px solid #546270;border-radius:4px;padding:.3em;gap:.24em;color:#ede8dc;cursor:pointer;text-align:center;font:inherit;letter-spacing:0;transition:border-color .15s,background .15s}
+#talents svg,#betaSkills svg{width:2.45em;height:2.45em;display:block;filter:drop-shadow(0 0 6px color-mix(in srgb,currentColor 42%,transparent));pointer-events:none}
+#talents .skillNode i{display:flex;align-items:center;justify-content:center}#talents .skillNode small{font-size:.79em;color:var(--paper)}
+#talents .skillNode strong{font-size:.92em;line-height:1.11;font-weight:600}
+#talents .skillNode.equipped{border-color:var(--class);background:linear-gradient(var(--affinity),#141f27)}#talents .equipped small{color:var(--class)}
+#talents .locked{border-color:#384047;background:#101723;color:#a6afbb}#talents .locked svg{filter:grayscale(1);opacity:.56}
+#talents .locked:before{content:"";position:absolute;top:.84em;right:.76em;border:1.3px solid #a2a7b0;border-radius:5px 5px 0 0;width:.42em;height:.48em}
+#talents .locked:after{content:"";position:absolute;top:1.26em;right:.6em;width:.9em;height:.63em;background:#a2a7b0;border-radius:1px}
+#talents .picked,#talents button:hover,#talents .drop,#talents button:focus-visible{border-color:#ffdc90;box-shadow:0 0 0 1px #ffdc90,inset 0 0 24px #ffcd7033;outline:none}
+#talentDetail h2{margin:.52em 0 .36em;font-size:1.6em}#talentDetail small,#spiritCard small,#talents footer small{color:var(--paper);font-size:.88em}
+#talents p{line-height:1.38;margin:.75em 0}#talentDetail .future{color:var(--class);font-size:.96em}#talentDetail .scaling{font-size:.91em;color:var(--paper)}
+.detailRow{padding:.22em 0;border-bottom:1px solid #eeeeee15}.detailRow span{color:var(--paper)}.detailRow b{font-weight:600;text-align:right}
+.pointPips{display:flex;gap:3px;margin:1.15em 0 .54em}.pointPips i{height:.45em;flex:1;background:#384150}.pointPips .filled{background:var(--class)}
+#talents .learn{width:100%;background:var(--class);color:#0e1423;font-weight:700;margin:0 0 .45em}#talents .learn:disabled{filter:grayscale(.8);opacity:.64;cursor:default}
+#talents footer{border-top:1px solid var(--edge);padding:.72em 0 0;text-align:center}
+.barInfo{color:#ffe8c1}.barInfo span{color:var(--class)}#buildBar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.68em;margin:.48em 0 .6em}
+#talents .buildSlot{flex-direction:row;min-height:4.3em;gap:.5em;padding:.42em .42em .42em 1.3em;background:#101b28;cursor:grab}
+#talents .buildSlot small{position:absolute;left:.46em;top:.24em;color:var(--class)}#talents .buildSlot span{font-size:.88em;text-align:left;line-height:1.15}
+#talents .buildSlot svg{flex-shrink:0;width:2.14em;height:2.14em}#talents [draggable=true]{cursor:grab}
+#betaSkills .rpgicon svg{width:1.37em;height:1.37em}#betaSkills .rpgicon{display:flex;align-items:center;justify-content:center}#betaHUD .powerLine{height:4px;border-radius:2px;margin:4px 0;background:#34363e}#betaHUD .powerLine i{display:block;height:100%;background:var(--class);box-shadow:0 0 6px var(--class)}
+#talents .buildSlot i{font-size:1.65em;color:#929597}
+@media(max-height:800px){#talents{padding-top:1.65vh;gap:.85em}#talents .skillNode svg{width:2em;height:2em}#talents .skillNode{gap:.16em}#talents h1{font-size:1.54em}#talents .buildSlot{min-height:3.9em}}
+@media(max-width:1040px){#talents{padding:1.3vh 1.5vw;font-size:12px}.skillBody{gap:.9em;grid-template-columns:165px 1fr 240px}.constellation{column-gap:1vw}#talents .buildSlot span{display:none}}
+@media(max-width:850px){#talents{display:block}#talents header{gap:.5em}#talents h1{font-size:1.15em}.skillBody{display:flex;flex-wrap:wrap;margin:1em 0;gap:1em}#talents .identity{width:calc(40% - .5em);height:385px}#talentDetail{width:calc(60% - .5em);height:385px}#branches{order:3;width:100%;gap:1em}.branch{min-height:223px}#buildBar{gap:4px}#talents .buildSlot{padding:1.2em .12em .24em}#talents .buildSlot svg{width:1.62em;height:1.62em}}
+
+#talents [draggable=true]{touch-action:none;-webkit-user-drag:none;user-select:none}#talents .dragSeal{position:fixed;transform:translate(-50%,-50%);pointer-events:none;z-index:200;display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--class);background:#141a25dd;border-radius:8px;box-shadow:0 8px 20px #03040baa}#talents .drop{background:var(--affinity)!important}#talents .skillNode strong{font-size:1em}#talents .skillNode svg{width:2.48em;height:2.48em}
